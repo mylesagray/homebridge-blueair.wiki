@@ -1,3 +1,11 @@
+# Global API Key
+
+At the current time it is believed that the API key is global (two confirmations), if you can follow the below process to confirm this, I will just bake it into the plugin.
+
+Currently the API key we believe to be is global is:
+
+`eyJhbGciOiJIUzI1NiJ9.eyJncmFudGVlIjoiYmx1ZWFpciIsImlhdCI6MTQ1MzEyNTYzMiwidmFsaWRpdHkiOi0xLCJqdGkiOiJkNmY3OGE0Yi1iMWNkLTRkZDgtOTA2Yi1kN2JkNzM0MTQ2NzQiLCJwZXJtaXNzaW9ucyI6WyJhbGwiXSwicXVvdGEiOi0xLCJyYXRlTGltaXQiOi0xfQ.CJsfWVzFKKDDA6rWdh-hjVVVE9S3d6Hu9BzXG9htWFw`
+
 # Finding API key
 
 Download [Charles](https://www.charlesproxy.com/) and launch it.
