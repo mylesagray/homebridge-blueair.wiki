@@ -1,6 +1,6 @@
 # Global API Key
 
-At the current time it is believed that the API key is global (two confirmations), if you can follow the below process to confirm this, I will just bake it into the plugin.
+At the current time it is believed that the API key is global through multiple community confirmations, if you can follow the below process to confirm this, I will just bake it into the plugin.
 
 Currently the API key we believe to be is global is:
 
