@@ -15,6 +15,7 @@ Download [Charles](https://www.charlesproxy.com/) and launch it.
    - api-eu-west-01.foobot.io
    - api.foobot.io
    - blueair-settings.herokuapp.com
+   - *.blueair.io
 
 On your mobile device add your computer's IP address and the port you chose for Charles proxy (by default `8888`).
 On iOS, this can be found in `Settings -> Wi-Fi -> [Network Name] (i) button -> HTTP Proxy -> Configure Proxy`
